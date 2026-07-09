@@ -1,0 +1,630 @@
+/* Mobile (Small Screens) */
+@media (min-width: 320px) and (max-width: 480px) {
+
+  /* Common CSS */
+  .container{
+    width: calc(100% - 40px);
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  .default_btn,
+  .unique_btn{
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+
+  /* Header CSS */
+  header{
+    padding-top: 20px;
+  }
+
+  .floating_img{
+    display: none;
+  }
+
+  nav{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .logo p{
+    font-size: 38px;
+    line-height: 48px;
+  }
+
+  .navigation{
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+  }
+
+  .navigation li{
+    text-align: center;
+  }
+
+  /* Hero CSS */
+  .hero_section{
+    background-size: cover;
+    background-position: bottom center;
+    margin-top: 30px;
+  }
+
+  .hero_content{
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero_text{
+    width: 100%;
+  }
+
+  .hero_text h3{
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .hero_text h1{
+    font-size: 46px;
+    line-height: 56px;
+    margin: 15px 0;
+  }
+
+  .hero_text p{
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .hero_buttons{
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .hero_img img{
+    max-width: 320px;
+    margin: auto;
+    display: block;
+  }
+
+  /* About CSS */
+  .about_section{
+    padding: 70px 0;
+  }
+
+  .about_content{
+    padding: 40px 20px;
+  }
+
+  .section_top h2{
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .section_top>p{
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .info_area{
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  /* What I Do Section */
+  .skill_content_area{
+    grid-template-columns: 1fr;
+    padding-bottom: 70px;
+  }
+
+  /* Summary Section */
+  .summary_contnet_area{
+    grid-template-columns: 1fr;
+    margin-top: 60px;
+  }
+
+  .left_summary h3{
+    font-size: 26px;
+  }
+
+  .summary_box h4{
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  .summary_box h5{
+    font-size: 18px;
+  }
+
+  .summary_btn{
+    padding-top: 20px;
+  }
+
+  /* Work Section */
+  .works{
+    padding: 70px 0;
+  }
+
+  .work_images{
+    grid-template-columns: 1fr;
+    grid-auto-rows: 250px;
+    grid-template-areas:
+      "one"
+      "two"
+      "three"
+      "four"
+      "five"
+      "six";
+  }
+
+  /* Contact Section */
+  .Contact{
+    padding: 70px 0;
+  }
+
+  .contact_content_area{
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contact_content_area h2{
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .contact_form_area form input,
+  .contact_form_area form textarea{
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+/* Mobile (Medium Screens) */
+@media (min-width: 481px) and (max-width: 767px) {
+
+  /* Common CSS */
+  .container {
+    width: calc(100% - 60px);
+    padding: 0 30px;
+    box-sizing: border-box;
+  }
+
+  .default_btn,
+  .unique_btn {
+    padding: 16px 28px;
+    font-size: 18px;
+  }
+
+  /* Header CSS */
+  header {
+    padding-top: 30px;
+  }
+
+  .floating_img {
+    display: none;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .logo p {
+    font-size: 42px;
+    line-height: 52px;
+  }
+
+  .navigation {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  /* Hero CSS */
+  .hero_section {
+    margin-top: 40px;
+    background-size: contain;
+    background-position: bottom center;
+  }
+
+  .hero_content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero_text {
+    width: 100%;
+  }
+
+  .hero_text h3 {
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .hero_text h1 {
+    font-size: 60px;
+    line-height: 70px;
+    margin: 18px 0;
+  }
+
+  .hero_text p {
+    font-size: 17px;
+    line-height: 30px;
+  }
+
+  .hero_buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .hero_img img {
+    max-width: 420px;
+    margin: auto;
+    display: block;
+  }
+
+  /* About CSS */
+  .about_section {
+    padding: 90px 0;
+  }
+
+  .about_content {
+    padding: 60px 35px;
+  }
+
+  .section_top h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .section_top > p {
+    font-size: 17px;
+    line-height: 30px;
+  }
+
+  .info_area {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  /* What I Do Section */
+  .skill_content_area {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding-bottom: 90px;
+  }
+
+  .skills_box {
+    padding: 25px;
+    gap: 20px;
+  }
+
+  /* Summary Section */
+  .summary_contnet_area {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 70px;
+  }
+
+  .left_summary h3 {
+    font-size: 28px;
+  }
+
+  .summary_box h4 {
+    font-size: 24px;
+    line-height: 34px;
+  }
+
+  .summary_btn {
+    padding-top: 35px;
+  }
+
+  /* Work Section */
+  .works {
+    padding: 90px 0;
+  }
+
+  .work_images {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 220px;
+    grid-template-areas:
+      "one two"
+      "three four"
+      "five six";
+  }
+
+  /* Contact Section */
+  .Contact {
+    padding: 90px 0;
+  }
+
+  .contact_content_area {
+    grid-template-columns: 1fr;
+    gap: 70px;
+  }
+
+  .contact_content_area h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .contact_form_area form input,
+  .contact_form_area form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+/* Tablets (Small) */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /* Common CSS */
+  .container {
+    width: calc(100% - 80px);
+    padding: 0 40px;
+    box-sizing: border-box;
+  }
+
+  .default_btn,
+  .unique_btn {
+    padding: 16px 30px;
+    font-size: 18px;
+  }
+
+  /* Header CSS */
+  header {
+    padding-top: 40px;
+  }
+
+  .floating_img {
+    opacity: 0.12;
+    height: 75%;
+  }
+
+  nav {
+    gap: 30px;
+  }
+
+  .logo p {
+    font-size: 42px;
+    line-height: 52px;
+  }
+
+  .navigation {
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .navigation li a {
+    font-size: 18px;
+  }
+
+  /* Hero CSS */
+  .hero_section {
+    margin-top: 40px;
+    background-size: contain;
+    background-position: bottom right;
+  }
+
+  .hero_content {
+    align-items: center;
+    gap: 30px;
+  }
+
+  .hero_text {
+    width: 52%;
+  }
+
+  .hero_text h3 {
+    font-size: 36px;
+    line-height: 46px;
+  }
+
+  .hero_text h1 {
+    font-size: 62px;
+    line-height: 72px;
+    margin: 18px 0;
+  }
+
+  .hero_text p {
+    font-size: 17px;
+    line-height: 29px;
+  }
+
+  .hero_buttons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero_img {
+    width: 48%;
+  }
+
+  .hero_img img {
+    width: 100%;
+  }
+
+  /* About CSS */
+  .about_section {
+    padding: 100px 0;
+  }
+
+  .about_content {
+    padding: 70px 50px;
+  }
+
+  .info_area {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+
+  /* What I Do Section */
+  .skill_content_area {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding-bottom: 100px;
+  }
+
+  .skills_box {
+    padding: 30px;
+  }
+
+  /* Summary Section */
+  .summary_contnet_area {
+    gap: 35px;
+    margin-top: 80px;
+  }
+
+  .left_summary h3 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .summary_box h4 {
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  .summary_box h5 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .summary_btn {
+    padding-top: 40px;
+  }
+
+  /* Work Section */
+  .works {
+    padding: 100px 0;
+  }
+
+  .work_images {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 260px;
+    grid-template-areas:
+      "one two"
+      "three four"
+      "five six";
+  }
+
+  /* Contact Section */
+  .Contact {
+    padding: 100px 0;
+  }
+
+  .contact_content_area {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .contact_content_area h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .contact_form_area form input,
+  .contact_form_area form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+/* Laptops & Small Desktops */
+@media (min-width: 1025px) and (max-width: 1200px) {
+
+  /* Common CSS */
+  .container {
+    width: calc(100% - 80px);
+    padding: 0 40px;
+    box-sizing: border-box;
+  }
+
+  /* Header CSS */
+  .floating_img {
+    left: 0;
+    height: 85%;
+  }
+
+  .navigation {
+    gap: 40px;
+  }
+
+  /* Hero CSS */
+  .hero_section {
+    background-size: 50%;
+  }
+
+  .hero_content {
+    gap: 40px;
+  }
+
+  .hero_text h1 {
+    font-size: 72px;
+    line-height: 82px;
+  }
+
+  .hero_text h3 {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .hero_text p {
+    font-size: 17px;
+  }
+
+  .hero_buttons {
+    gap: 16px;
+  }
+
+  /* About CSS */
+  .about_content {
+    padding: 100px 80px;
+  }
+
+  .info_area {
+    gap: 20px;
+  }
+
+  /* What I Do Section */
+  .skill_content_area {
+    gap: 20px;
+  }
+
+  .skills_box {
+    padding: 25px;
+  }
+
+  /* Summary Section */
+  .summary_contnet_area {
+    gap: 40px;
+  }
+
+  /* Work Section */
+  .work_images {
+    grid-auto-rows: 220px;
+  }
+
+  /* Contact Section */
+  .contact_content_area {
+    gap: 60px;
+  }
+
+  .contact_form_area form input,
+  .contact_form_area form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+
+
+/* Large Screens (Desktops) */
+@media (min-width: 1201px){
+
+}
